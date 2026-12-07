@@ -1,0 +1,37 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS files
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+build/
+dist/
+work/
+*.uf2
+*.elf
+*.o
+*.exe
+*.dll
+*.zip
+*.log
+
+# Local configuration and private data
+.env
+.env.*
+/config/*.local.json
+/config/*.local.png
+/config/*.local.npz
+/logs/
+*.records

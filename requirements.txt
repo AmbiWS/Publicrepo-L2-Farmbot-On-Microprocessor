@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pyserial
+hidapi
+bettercam==1.0.0
+PySide6
+certifi==2026.10.23

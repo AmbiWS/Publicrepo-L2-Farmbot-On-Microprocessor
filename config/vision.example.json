@@ -1,0 +1,114 @@
+{
+  "rois": {
+    "channel1": null,
+    "channel3": null,
+    "channel2": null,
+    "zone": null,
+    "zone_channel1": null,
+    "zones": null,
+    "messages": null,
+    "trigger_bar": null,
+    "reset": null,
+    "marker_panel": null,
+    "marker_status": null,
+    "anchor": null,
+    "zone_name": null
+  },
+  "hsv_ranges": {
+    "channel1": [
+      [
+        170,
+        100,
+        70
+      ],
+      [
+        10,
+        255,
+        255
+      ]
+    ],
+    "channel3": [
+      [
+        95,
+        80,
+        60
+      ],
+      [
+        130,
+        255,
+        255
+      ]
+    ],
+    "channel2": [
+      [
+        15,
+        80,
+        60
+      ],
+      [
+        40,
+        255,
+        255
+      ]
+    ],
+    "zone_channel1": [
+      [
+        170,
+        100,
+        70
+      ],
+      [
+        10,
+        255,
+        255
+      ]
+    ],
+    "zones": [
+      [
+        15,
+        90,
+        100
+      ],
+      [
+        40,
+        255,
+        255
+      ]
+    ]
+  },
+  "thresholds": {
+    "default": 0.85
+  },
+  "templates": {},
+  "template_rois": {},
+  "min_zone_area": 12,
+  "paused": false,
+  "idle_mode": false,
+  "share_debug_frame": false,
+  "roi_frames": {
+    "channel1": false,
+    "channel2": false,
+    "channel3": false
+  },
+  "event_frames": {
+    "messages": false,
+    "reset": false
+  },
+  "include_white_chat": true,
+  "adhd_strafe_enabled": true,
+  "zone_frames": {
+    "zone": false,
+    "zone_channel1": false,
+    "trigger_bar": false,
+    "marker_panel": false,
+    "marker_status": false,
+    "anchor": false,
+    "zone_name": false
+  },
+  "routine_mode": "MD",
+  "vam_hotkey": null,
+  "vam_limit": 50,
+  "nm_enabled": false,
+  "short_enabled": false,
+  "sreset_enabled": false
+}
